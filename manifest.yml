@@ -1,0 +1,19 @@
+modules:
+  jira:projectPage:
+    - key: sprint-dashboard-hello-world-project-page
+      resource: main
+      resolver:
+        function: resolver
+      title: sprint-dashboard
+  function:
+    - key: resolver
+      handler: index.handler
+resources:
+  - key: main
+    path: static/app/build
+app:
+  runtime:
+    name: nodejs24.x
+    memoryMB: 256
+    architecture: arm64
+  id: ari:cloud:ecosystem::app/c8bf0476-b8d0-4ca4-bbe4-e2b6464fb421
